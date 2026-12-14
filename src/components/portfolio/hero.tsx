@@ -22,7 +22,7 @@ export function Hero() {
   return (
     <section
       id="hero"
-      className="relative flex min-h-svh items-center overflow-hidden pt-16"
+      className="relative  flex min-h-svh items-center overflow-hidden pt-16"
     >
       {/* Decorative glow */}
       <div
