@@ -73,6 +73,22 @@ export type Project = {
 }
 
 export const projects: Project[] = [
+  {
+    title: "Clínica lumina",
+    description: "Landing page moderna e responsiva para uma clínica odontológica e de estética facial, com apresentação de tratamentos, diferenciais e depoimentos.  Possui integração com WhatsApp para agendamentos, FAQ interativo, localização com Google Maps e animações.",
+    image: "/projetos/clinica.png",
+    technologies: ["HTML", "Tailwind CSS","JavaScript"],
+    github: "https://github.com/Gustavooli122/clinica-lumina",
+    demo: "https://clinica-lumina-topaz.vercel.app/",
+  },
+  {
+    title: "Grao nobre",
+    description: "Site moderno e responsivo para a cafeteria Grão Nobre, com cardápio interativo, galeria de imagens e apresentação da marca. Possui carrinho de compras, filtros por categoria, aplicação de cupons e finalização de pedidos por e-mail.",
+    image: "/projetos/graoNobre.png",
+    technologies: ["HTML", "Tailwind CSS","JavaScript"],
+    github: "https://github.com/Gustavooli122/grao-nobre-modelo",
+    demo: "https://grao-nobre-modelo.vercel.app/",
+  },
    {
     title: "Clareia",
     description:
